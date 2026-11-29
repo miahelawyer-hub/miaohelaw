@@ -17,6 +17,8 @@ tags:
 pairedArticlePath: "/en/blog/china-divorce-agreement-cannot-change-ontario/"
 relatedIntro: "能不能改、没领证算不算、加拿大怎么生效，是三笔账："
 relatedReading:
+  - slug: china-divorce-no-custody-ontario-second-certificate
+    line: "中国已经离了，离婚证上没有抚养权，安省一般不再发离婚证。要写清抚养权那个文件是判决。这篇是协议备案后改不了。"
   - slug: separation-agreement-vs-divorce-ontario
     line: "加拿大没有离婚协议，对应的是分居协议。这篇是中国的离婚协议备案后改不了。"
   - slug: separation-agreement-validity-ontario

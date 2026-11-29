@@ -17,6 +17,8 @@ tags:
 pairedArticlePath: "/en/blog/sole-custody-vs-child-lives-with-me-ontario/"
 relatedIntro: "抚养权拆成两件事、协议锁不住孩子、抚养费数字对不上离婚证发不下来，是三笔账："
 relatedReading:
+  - slug: china-divorce-no-custody-ontario-second-certificate
+    line: "中国已经离了，离婚证上没有抚养权，安省要的是判决不是第二张离婚证。这篇是孩子跟你住不是抚养权。"
   - slug: child-custody-ontario-chinese
     line: "决策责任和育儿时间，法院只看孩子最佳利益。"
   - slug: marriage-contract-child-parenting-ontario

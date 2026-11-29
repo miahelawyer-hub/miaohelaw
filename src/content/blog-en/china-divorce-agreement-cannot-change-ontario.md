@@ -17,6 +17,8 @@ tags:
 pairedArticlePath: "/blog/china-divorce-agreement-cannot-change-ontario/"
 relatedIntro: "Whether the filed agreement can be changed, whether it counts without the certificate, and when a Canadian agreement takes effect are three separate issues:"
 relatedReading:
+  - slug: china-divorce-no-custody-ontario-second-certificate
+    line: "Already divorced in China, certificate silent on custody: Ontario generally will not issue another one. Custody is in a court order. This piece is a filed agreement that cannot be changed."
   - slug: separation-agreement-vs-divorce-ontario
     line: "Canada has no divorce agreement. The equivalent is a separation agreement. This piece is a Chinese divorce agreement that cannot be changed once filed."
   - slug: separation-agreement-validity-ontario

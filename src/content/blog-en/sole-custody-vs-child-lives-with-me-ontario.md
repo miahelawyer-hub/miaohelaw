@@ -17,6 +17,8 @@ tags:
 pairedArticlePath: "/blog/sole-custody-vs-child-lives-with-me-ontario/"
 relatedIntro: "Custody split in two, a prenup that cannot lock the child, and a support figure that stalls the divorce order are three separate issues:"
 relatedReading:
+  - slug: china-divorce-no-custody-ontario-second-certificate
+    line: "Already divorced in China: Ontario generally will not issue a second certificate, and custody is a court order. This piece is why kids living with you is not custody."
   - slug: child-custody-ontario-chinese
     line: "Decision-making and parenting time — the court only looks at the child's best interests."
   - slug: marriage-contract-child-parenting-ontario
