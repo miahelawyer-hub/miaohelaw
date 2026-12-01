@@ -18,6 +18,8 @@ tags:
 pairedArticlePath: "/blog/signing-officer-not-shareholder-creditor-ontario/"
 relatedIntro: "Whether a signing officer is a shareholder, who the creditor looks at, and what you actually signed are three separate issues:"
 relatedReading:
+  - slug: separation-agreement-company-shares-shareholders-agreement-ontario
+    line: "Writing who gets how many shares in a separation agreement does not complete the transfer until the register is updated. This piece is a signing officer, not a shareholder."
   - slug: spouse-company-loan-no-personal-guarantee-ontario
     line: "No personal guarantee, the creditor cannot come after you. The loan still shrinks net family property. This piece is a signing officer, not a shareholder."
   - slug: company-in-my-name-never-looked-books-divorce-ontario

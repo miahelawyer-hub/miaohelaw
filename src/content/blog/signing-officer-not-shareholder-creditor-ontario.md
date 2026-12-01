@@ -18,6 +18,8 @@ tags:
 pairedArticlePath: "/en/blog/signing-officer-not-shareholder-creditor-ontario/"
 relatedIntro: "签字授权人是不是股东、债主看谁、到底签了什么，是三笔账："
 relatedReading:
+  - slug: separation-agreement-company-shares-shareholders-agreement-ontario
+    line: "分居协议写了谁占多少，登记册没改就不算完成。这篇是签字授权人不是股东。"
   - slug: spouse-company-loan-no-personal-guarantee-ontario
     line: "没签个人担保，债主不能找你要。但这笔债会扣进配偶净家庭财产。这篇是签字授权人，不是股东。"
   - slug: company-in-my-name-never-looked-books-divorce-ontario

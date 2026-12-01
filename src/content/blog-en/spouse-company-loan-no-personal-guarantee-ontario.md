@@ -18,6 +18,8 @@ tags:
 pairedArticlePath: "/blog/spouse-company-loan-no-personal-guarantee-ontario/"
 relatedIntro: "Whether the creditor can come after you, how the shares are counted, and why not having to repay still leaves you with less are three separate issues:"
 relatedReading:
+  - slug: separation-agreement-company-shares-shareholders-agreement-ontario
+    line: "A separation agreement that records how shares are divided still needs corporate documents, because the company is a separate legal person. This piece is a company loan with no personal guarantee."
   - slug: signing-officer-not-shareholder-creditor-ontario
     line: "A signing officer who is not a shareholder: generally the creditor cannot come after the person who signed. This piece is no personal guarantee: the creditor cannot come after you, but equalization may still shrink."
   - slug: spouse-sudden-debts-share-ontario

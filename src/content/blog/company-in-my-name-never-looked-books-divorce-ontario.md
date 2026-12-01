@@ -19,6 +19,8 @@ tags:
 pairedArticlePath: "/en/blog/company-in-my-name-never-looked-books-divorce-ontario/"
 relatedIntro: "名下怎么算、信托怎么争、收入怎么推定，是三笔账："
 relatedReading:
+  - slug: separation-agreement-company-shares-shareholders-agreement-ontario
+    line: "分居协议写了股权怎么分，还要另签公司文件。这篇是名下先算谁的。"
   - slug: spouse-company-loan-no-personal-guarantee-ontario
     line: "公司贷了款、没签个人担保，债主不能找你。计入的是股份价值，不是贷款本身。"
   - slug: signing-officer-not-shareholder-creditor-ontario

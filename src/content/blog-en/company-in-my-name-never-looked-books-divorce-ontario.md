@@ -19,6 +19,8 @@ tags:
 pairedArticlePath: "/blog/company-in-my-name-never-looked-books-divorce-ontario/"
 relatedIntro: "Where the shares are counted, how a trust is claimed, and how income is imputed are three separate issues:"
 relatedReading:
+  - slug: separation-agreement-company-shares-shareholders-agreement-ontario
+    line: "A separation agreement that records the split still needs corporate documents to move the shares. This article is whose name is counted first."
   - slug: spouse-company-loan-no-personal-guarantee-ontario
     line: "A company loan with no personal guarantee: the creditor cannot come after you. What goes in is the value of the shares, not the loan itself."
   - slug: signing-officer-not-shareholder-creditor-ontario
