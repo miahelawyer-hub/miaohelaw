@@ -19,6 +19,8 @@ tags:
 pairedArticlePath: "/blog/company-in-my-name-never-looked-books-divorce-ontario/"
 relatedIntro: "Where the shares are counted, how a trust is claimed, and how income is imputed are three separate issues:"
 relatedReading:
+  - slug: divorce-court-award-half-company-shares-ontario
+    line: "The court generally will not award you half the company shares. It divides value, not the shares. This article is whose name is counted first."
   - slug: separation-agreement-company-shares-shareholders-agreement-ontario
     line: "A separation agreement that records the split still needs corporate documents to move the shares. This article is whose name is counted first."
   - slug: spouse-company-loan-no-personal-guarantee-ontario

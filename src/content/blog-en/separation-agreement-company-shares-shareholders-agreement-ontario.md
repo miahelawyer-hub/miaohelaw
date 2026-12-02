@@ -19,6 +19,8 @@ tags:
 pairedArticlePath: "/blog/separation-agreement-company-shares-shareholders-agreement-ontario/"
 relatedIntro: "Whether a separation agreement binds the company, when the shares actually move, and what a shareholders agreement does after the move are three separate issues:"
 relatedReading:
+  - slug: divorce-court-award-half-company-shares-ontario
+    line: "The court generally will not award you half the company shares. It divides value, not the shares. This piece is: the agreement records the split, the corporate documents still have to be signed."
   - slug: company-in-my-name-never-looked-books-divorce-ontario
     line: "Registration counts first. This piece is: the separation agreement records the split, but the shares have not moved."
   - slug: spouse-company-loan-no-personal-guarantee-ontario
