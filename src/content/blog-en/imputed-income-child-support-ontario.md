@@ -13,6 +13,8 @@ tags:
   - "miao-he-lawyer"
   - "ontario-family-law"
 relatedReading:
+  - slug: separation-agreement-fixed-dividend-sue-company-ontario
+    line: "A promised annual dividend in a separation agreement generally does not let you sue the company. For support, the court can look through the company and impute income if profits are taken as salary."
   - slug: parents-yearly-gift-letter-not-enough-ontario
     line: "Regular parental money spent on living costs can be treated as income. This piece is a spouse who will not work, and the court can impute income."
   - slug: company-in-my-name-never-looked-books-divorce-ontario

@@ -18,6 +18,8 @@ tags:
 pairedArticlePath: "/en/blog/divorce-court-award-half-company-shares-ontario/"
 relatedIntro: "法院分不分股权、分的是什么、第11条那个例外，是三笔账："
 relatedReading:
+  - slug: separation-agreement-fixed-dividend-sue-company-ontario
+    line: "分居协议写了每年固定股息，公司不发，一般不能告公司。这篇是法院一般不会把股份判给你一半。"
   - slug: separation-agreement-company-shares-shareholders-agreement-ontario
     line: "分居协议写了股权怎么分，还要另签公司文件。这篇是法院一般不会把股份判给你一半。"
   - slug: company-in-my-name-never-looked-books-divorce-ontario

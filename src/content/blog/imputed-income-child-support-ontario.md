@@ -15,6 +15,8 @@ tags:
   - "miao-he-lawyer"
   - "toronto-chinese-family-lawyer"
 relatedReading:
+  - slug: separation-agreement-fixed-dividend-sue-company-ontario
+    line: "分居协议写了每年固定股息，公司不发，一般不能告公司。抚养费可以看穿公司，把利润当工资拿走，法庭可以推算收入。"
   - slug: parents-yearly-gift-letter-not-enough-ontario
     line: "父母定期给的钱拿去付生活费，也可能被当成收入。这篇是故意不工作，法院可以推算收入。"
   - slug: company-in-my-name-never-looked-books-divorce-ontario

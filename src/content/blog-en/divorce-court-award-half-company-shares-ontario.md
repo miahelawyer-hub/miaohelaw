@@ -18,6 +18,8 @@ tags:
 pairedArticlePath: "/blog/divorce-court-award-half-company-shares-ontario/"
 relatedIntro: "Whether the court splits the shares, what it actually divides, and the narrow exception in section 11 are three separate issues:"
 relatedReading:
+  - slug: separation-agreement-fixed-dividend-sue-company-ontario
+    line: "A promised annual dividend in a separation agreement generally does not let you sue the company. This piece is: the court generally will not award you half the shares."
   - slug: separation-agreement-company-shares-shareholders-agreement-ontario
     line: "A separation agreement that records how shares are divided still needs corporate documents. This piece is: the court generally will not award you half the shares."
   - slug: company-in-my-name-never-looked-books-divorce-ontario

@@ -19,6 +19,8 @@ tags:
 pairedArticlePath: "/en/blog/separation-agreement-company-shares-shareholders-agreement-ontario/"
 relatedIntro: "分居协议管不管得了公司、股权怎么才算动了、股东协议管什么，是三笔账："
 relatedReading:
+  - slug: separation-agreement-fixed-dividend-sue-company-ontario
+    line: "分居协议写了每年固定股息，公司不发，一般不能告公司。这篇是协议写了股权怎么分，还要另签公司文件。"
   - slug: divorce-court-award-half-company-shares-ontario
     line: "离婚法院一般不会把公司股份判给你一半。分的是价值，不是股权。这篇是协议写了怎么分，还要另签公司文件。"
   - slug: company-in-my-name-never-looked-books-divorce-ontario
