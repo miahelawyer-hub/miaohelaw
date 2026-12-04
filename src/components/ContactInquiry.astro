@@ -1,10 +1,13 @@
 ---
+import { holidayCopy } from '../data/holiday-notice';
+
 interface Props {
 	lang?: 'zh' | 'en';
 }
 
 const lang = Astro.props.lang === 'en' ? 'en' : 'zh';
 const accessKey = import.meta.env.PUBLIC_WEB3FORMS_ACCESS_KEY ?? '';
+const holiday = holidayCopy[lang];
 const copy =
 	lang === 'zh'
 		? {
@@ -15,7 +18,8 @@ const copy =
 				email: '邮箱',
 				question: '询问的问题',
 				submit: '发送询问',
-				note: '发送本表不表示已经建立律师委托关系。通常 3 个工作日内回复。',
+				note: holiday.formNoteOpen,
+				noteClosed: holiday.formNoteClosed,
 				successTitle: '已收到',
 				success: '询问已经发送。律师会回复到您留下的邮箱。',
 				missing: '在线询问暂时无法发送。请致电 647-930-6688，或电邮 miao@miaohelaw.ca。',
@@ -32,7 +36,8 @@ const copy =
 				email: 'Email',
 				question: 'Your question',
 				submit: 'Send inquiry',
-				note: 'Sending this form does not create a lawyer-client relationship. We usually reply within 3 business days.',
+				note: holiday.formNoteOpen,
+				noteClosed: holiday.formNoteClosed,
 				successTitle: 'Received',
 				success: 'Your inquiry has been sent. We will reply to the email you provided.',
 				missing: 'This form cannot be sent online right now. Please call 647-930-6688 or email miao@miaohelaw.ca.',
@@ -99,7 +104,12 @@ const copy =
 			</span>
 			<textarea name="Question" rows="5" required></textarea>
 		</label>
-		<p class="inquiry-note">{copy.note}</p>
+		<p
+			class="inquiry-note"
+			data-holiday-response-note
+			data-open={copy.note}
+			data-closed={copy.noteClosed}
+		>{copy.note}</p>
 		<p class="inquiry-status" data-status role="alert"></p>
 		<button type="submit" class="inquiry-submit">{copy.submit}</button>
 	</form>

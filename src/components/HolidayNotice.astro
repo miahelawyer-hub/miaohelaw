@@ -1,0 +1,60 @@
+---
+import {
+	HOLIDAY_CLOSED_START,
+	HOLIDAY_REOPEN,
+	holidayCopy,
+} from '../data/holiday-notice';
+
+interface Props {
+	lang?: 'zh' | 'en';
+}
+
+const lang = Astro.props.lang === 'en' ? 'en' : 'zh';
+const copy = holidayCopy[lang];
+---
+
+<div
+	class="holiday-notice"
+	data-holiday-notice
+	data-closed-start={HOLIDAY_CLOSED_START}
+	data-reopen={HOLIDAY_REOPEN}
+	role="status"
+>
+	<p class="holiday-notice__text" data-holiday-phase="advance" set:html={copy.advance} />
+	<p class="holiday-notice__text" data-holiday-phase="closed" hidden set:html={copy.closed} />
+</div>
+<script src="/js/holiday-notice.js" defer></script>
+
+<style>
+	.holiday-notice {
+		background: #f7efe2;
+		color: #2c1810;
+		border-bottom: 1px solid #c8a86a;
+		padding: 0.7rem 1.25rem;
+		text-align: center;
+	}
+	.holiday-notice[hidden] {
+		display: none;
+	}
+	.holiday-notice__text {
+		margin: 0 auto;
+		max-width: 52rem;
+		font-size: 0.9rem;
+		line-height: 1.55;
+	}
+	.holiday-notice__text[hidden] {
+		display: none;
+	}
+	.holiday-notice__text :global(strong) {
+		font-weight: 700;
+	}
+	@media (max-width: 720px) {
+		.holiday-notice {
+			padding: 0.65rem 0.9rem;
+			text-align: left;
+		}
+		.holiday-notice__text {
+			font-size: 0.84rem;
+		}
+	}
+</style>

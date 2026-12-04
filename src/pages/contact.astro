@@ -5,6 +5,7 @@ import Footer from '../components/Footer.astro';
 import ContactInquiry from '../components/ContactInquiry.astro';
 import { SITE_LAST_UPDATED_ZH } from '../consts';
 import { GEO_COPY_ZH } from '../data/geo-copy';
+import { holidayCopy } from '../data/holiday-notice';
 ---
 
 <!doctype html>
@@ -220,7 +221,12 @@ import { GEO_COPY_ZH } from '../data/geo-copy';
                 <a href="tel:6479306688" class="btn-primary">📞 立即致电预约</a>
                 <a href="mailto:miao@miaohelaw.ca" class="btn-secondary">发送电邮</a>
               </div>
-              <p class="response-note">通常3个工作日内回复 · 现正接受新案件</p>
+              <p
+                class="response-note"
+                data-holiday-response-note
+                data-open={holidayCopy.zh.contactOpen}
+                data-closed={holidayCopy.zh.contactClosed}
+              >{holidayCopy.zh.contactOpen}</p>
             </div>
 
             <ContactInquiry />

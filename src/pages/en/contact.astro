@@ -5,6 +5,7 @@ import Footer from '../../components/Footer.astro';
 import ContactInquiry from '../../components/ContactInquiry.astro';
 import { SITE_LAST_UPDATED_EN } from '../../consts';
 import { GEO_COPY_EN } from '../../data/geo-copy';
+import { holidayCopy } from '../../data/holiday-notice';
 ---
 <!doctype html>
 <html lang="en">
@@ -721,7 +722,12 @@ import { GEO_COPY_EN } from '../../data/geo-copy';
                 <a href="tel:6479306688" class="btn-primary">📞 Call to Book Now</a>
                 <a href="mailto:miao@miaohelaw.ca" class="btn-secondary">Send Email</a>
               </div>
-              <p class="response-note">Usually responds within 3 business days · Currently accepting new files</p>
+              <p
+                class="response-note"
+                data-holiday-response-note
+                data-open={holidayCopy.en.contactOpen}
+                data-closed={holidayCopy.en.contactClosed}
+              >{holidayCopy.en.contactOpen}</p>
             </div>
 
             <ContactInquiry lang="en" />
