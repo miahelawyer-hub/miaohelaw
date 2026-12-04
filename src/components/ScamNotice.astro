@@ -1,0 +1,156 @@
+---
+import { scamCopy } from '../data/scam-notice';
+
+interface Props {
+	lang?: 'zh' | 'en';
+}
+
+const lang = Astro.props.lang === 'en' ? 'en' : 'zh';
+const copy = scamCopy[lang];
+const closeLabel = lang === 'en' ? 'Close notice' : '关闭声明';
+---
+
+<div class="scam-modal" data-scam-notice hidden role="dialog" aria-modal="true" aria-labelledby="scam-notice-title">
+	<div class="scam-modal__backdrop" data-scam-notice-dismiss></div>
+	<div class="scam-modal__card">
+		<button class="scam-notice__close" type="button" data-scam-notice-close aria-label={closeLabel}>
+			×
+		</button>
+		<div class="scam-notice__body">
+			<p class="scam-notice__title" id="scam-notice-title">{copy.title}</p>
+			<p class="scam-notice__text" set:html={copy.body} />
+		</div>
+	</div>
+</div>
+<script is:inline>
+	(function () {
+		var key = 'miaohelaw-scam-notice';
+		var box = document.querySelector('[data-scam-notice]');
+		if (!box) return;
+		if (window.localStorage.getItem(key) === '1') {
+			box.hidden = true;
+			return;
+		}
+		box.hidden = false;
+		function dismiss() {
+			window.localStorage.setItem(key, '1');
+			box.hidden = true;
+		}
+		var close = box.querySelector('[data-scam-notice-close]');
+		if (close) close.addEventListener('click', dismiss);
+		var backdrop = box.querySelector('[data-scam-notice-dismiss]');
+		if (backdrop) backdrop.addEventListener('click', dismiss);
+	})();
+</script>
+
+<style>
+	.scam-modal {
+		isolation: isolate;
+	}
+</style>
+<style is:inline>
+	[data-scam-notice] {
+		position: fixed;
+		inset: 0;
+		z-index: 2000;
+		display: grid;
+		place-items: center;
+		padding: 1rem;
+	}
+	[data-scam-notice][hidden] {
+		display: none !important;
+	}
+	[data-scam-notice] .scam-modal__backdrop {
+		position: absolute;
+		inset: 0;
+		background: rgba(20, 10, 6, 0.55);
+	}
+	[data-scam-notice] .scam-modal__card {
+		position: relative;
+		z-index: 1;
+		width: min(36rem, calc(100vw - 1.5rem));
+		max-height: min(70vh, 24rem);
+		overflow: visible;
+		background: #2b1812;
+		color: #fff8ee;
+		padding: 1.25rem 1.2rem 1.25rem 1.25rem;
+		border: 1px solid #c8a86a;
+		border-radius: 0.45rem;
+		box-shadow: 0 16px 48px rgba(20, 10, 6, 0.5);
+	}
+	[data-scam-notice] .scam-notice__close {
+		position: absolute;
+		top: 0.45rem;
+		right: 0.45rem;
+		z-index: 2;
+		display: grid;
+		place-items: center;
+		width: 2.15rem;
+		height: 2.15rem;
+		margin: 0;
+		padding: 0;
+		border: 1px solid #c8a86a;
+		border-radius: 999px;
+		appearance: none;
+		background: #3a2118;
+		color: #f0dc9a;
+		font-size: 1.35rem;
+		line-height: 1;
+		cursor: pointer;
+	}
+	[data-scam-notice] .scam-notice__close:hover,
+	[data-scam-notice] .scam-notice__close:focus-visible {
+		color: #fff8e8;
+		background: #4a2c20;
+		border-color: #f0dc9a;
+	}
+	[data-scam-notice] .scam-notice__body {
+		padding-right: 2.1rem;
+		max-height: min(58vh, 20rem);
+		overflow: auto;
+	}
+	[data-scam-notice] .scam-notice__title {
+		margin: 0 0 0.45rem;
+		font-size: 1.08rem;
+		font-weight: 700;
+		letter-spacing: 0.03em;
+		line-height: 1.4;
+		text-align: left;
+	}
+	[data-scam-notice] .scam-notice__text {
+		margin: 0;
+		font-size: 0.96rem;
+		font-weight: 400;
+		line-height: 1.75;
+		letter-spacing: 0.02em;
+		text-align: left;
+	}
+	[data-scam-notice] .scam-notice__text a {
+		color: #f0dc9a;
+		font-weight: 600;
+		text-decoration: underline;
+		text-underline-offset: 0.14em;
+	}
+	[data-scam-notice] .scam-notice__text a:hover {
+		color: #fff8e8;
+	}
+	[data-scam-notice] .scam-notice__payee {
+		display: inline;
+		white-space: nowrap;
+		font-weight: 700;
+		letter-spacing: 0.03em;
+		color: #ffe9b0;
+	}
+	@media (max-width: 720px) {
+		[data-scam-notice] .scam-modal__card {
+			padding: 1.05rem 1rem 1.05rem 1.05rem;
+			max-height: min(76vh, 22rem);
+		}
+		[data-scam-notice] .scam-notice__title {
+			font-size: 1rem;
+		}
+		[data-scam-notice] .scam-notice__text {
+			font-size: 0.92rem;
+		}
+	}
+</style>
