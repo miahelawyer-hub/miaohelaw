@@ -21,113 +21,101 @@ const copy = holidayCopy[lang];
 	role="status"
 >
 	<img
-		class="holiday-notice__garland holiday-notice__garland--top"
-		src="/images/holiday/pine-branch.jpg"
+		class="holiday-notice__lintel"
+		src="/images/holiday/garland.png"
 		alt=""
-		width="960"
-		height="540"
+		width="900"
+		height="209"
 		decoding="async"
 		aria-hidden="true"
 	/>
 	<div class="holiday-notice__row">
-		<img
-			class="holiday-notice__tree"
-			src="/images/holiday/christmas-tree.jpg"
-			alt=""
-			width="360"
-			height="480"
-			decoding="async"
-			aria-hidden="true"
-		/>
-		<img
-			class="holiday-notice__holly"
-			src="/images/holiday/holly.jpg"
-			alt=""
-			width="240"
-			height="240"
-			decoding="async"
-			aria-hidden="true"
-		/>
+		<div class="holiday-notice__side">
+			<img
+				class="holiday-notice__bells"
+				src="/images/holiday/gold-bells.png"
+				alt=""
+				width="88"
+				height="110"
+				decoding="async"
+				aria-hidden="true"
+			/>
+			<img
+				class="holiday-notice__tree"
+				src="/images/holiday/christmas-tree.png"
+				alt=""
+				width="200"
+				height="400"
+				decoding="async"
+				aria-hidden="true"
+			/>
+		</div>
 		<div class="holiday-notice__copy">
 			<p class="holiday-notice__text" data-holiday-phase="advance" set:html={copy.advance} />
 			<p class="holiday-notice__text" data-holiday-phase="closed" hidden set:html={copy.closed} />
 		</div>
-		<img
-			class="holiday-notice__holly holiday-notice__holly--flip"
-			src="/images/holiday/holly.jpg"
-			alt=""
-			width="240"
-			height="240"
-			decoding="async"
-			aria-hidden="true"
-		/>
-		<img
-			class="holiday-notice__tree holiday-notice__tree--flip"
-			src="/images/holiday/christmas-tree.jpg"
-			alt=""
-			width="360"
-			height="480"
-			decoding="async"
-			aria-hidden="true"
-		/>
+		<div class="holiday-notice__side">
+			<img
+				class="holiday-notice__bells"
+				src="/images/holiday/gold-bells.png"
+				alt=""
+				width="88"
+				height="110"
+				decoding="async"
+				aria-hidden="true"
+			/>
+			<img
+				class="holiday-notice__tree"
+				src="/images/holiday/christmas-tree.png"
+				alt=""
+				width="200"
+				height="400"
+				decoding="async"
+				aria-hidden="true"
+			/>
+		</div>
 	</div>
-	<img
-		class="holiday-notice__garland holiday-notice__garland--bottom"
-		src="/images/holiday/pine-branch.jpg"
-		alt=""
-		width="960"
-		height="540"
-		decoding="async"
-		aria-hidden="true"
-	/>
-	<svg class="holiday-notice__star holiday-notice__star--l" viewBox="0 0 24 24" aria-hidden="true">
-		<path
-			fill="#c8a86a"
-			d="M12 1.6l2.3 6.6H21l-5.4 4.1 2.1 6.7L12 15.2 6.3 19l2.1-6.7L3 8.2h6.7L12 1.6z"></path>
-	</svg>
-	<svg class="holiday-notice__star holiday-notice__star--r" viewBox="0 0 24 24" aria-hidden="true">
-		<path
-			fill="#c8a86a"
-			d="M12 1.6l2.3 6.6H21l-5.4 4.1 2.1 6.7L12 15.2 6.3 19l2.1-6.7L3 8.2h6.7L12 1.6z"></path>
-	</svg>
 </div>
 <script src="/js/holiday-notice.js" defer></script>
 
 <style>
 	.holiday-notice {
 		position: relative;
-		overflow: hidden;
 		background: #f7efe2;
 		color: #2c1810;
 		border-bottom: 1px solid #c8a86a;
+		box-shadow:
+			inset 3px 0 0 #c8a86a,
+			inset -3px 0 0 #c8a86a;
+		padding: 0.2rem 0.9rem 0.45rem;
 	}
 	.holiday-notice[hidden] {
 		display: none;
 	}
-	.holiday-notice__garland {
+	.holiday-notice__lintel {
 		display: block;
-		width: 100%;
-		height: 2.15rem;
-		object-fit: cover;
-		object-position: center 42%;
-		mix-blend-mode: multiply;
+		width: min(48rem, 94%);
+		height: 2.7rem;
+		margin: 0 auto 0.05rem;
+		object-fit: contain;
 		pointer-events: none;
-	}
-	.holiday-notice__garland--bottom {
-		transform: scaleY(-1);
-		height: 1.85rem;
-		object-position: center 58%;
 	}
 	.holiday-notice__row {
 		display: flex;
 		align-items: center;
-		justify-content: center;
-		gap: 0.45rem;
-		padding: 0.15rem 1rem 0.25rem;
+		justify-content: space-between;
+		gap: 0.5rem;
+	}
+	.holiday-notice__side {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: flex-end;
+		gap: 0.12rem;
+		flex: 0 0 auto;
 	}
 	.holiday-notice__copy {
 		flex: 1 1 auto;
-		max-width: 46rem;
 		min-width: 0;
 	}
 	.holiday-notice__text {
@@ -143,76 +131,49 @@ const copy = holidayCopy[lang];
 		font-weight: 700;
 	}
 	.holiday-notice__tree,
-	.holiday-notice__holly {
-		flex-shrink: 0;
+	.holiday-notice__bells {
 		display: block;
-		mix-blend-mode: multiply;
 		pointer-events: none;
+		object-fit: contain;
+	}
+	.holiday-notice__bells {
+		height: 1.9rem;
+		width: auto;
+		max-height: 1.9rem;
+		min-height: 0;
 	}
 	.holiday-notice__tree {
-		height: 3.55rem;
+		height: 3.35rem;
 		width: auto;
-	}
-	.holiday-notice__tree--flip,
-	.holiday-notice__holly--flip {
-		transform: scaleX(-1);
-	}
-	.holiday-notice__holly {
-		height: 1.85rem;
-		width: auto;
-	}
-	.holiday-notice__star {
-		position: absolute;
-		width: 0.85rem;
-		height: 0.85rem;
-		opacity: 0.85;
-		pointer-events: none;
-	}
-	.holiday-notice__star--l {
-		left: 4.6rem;
-		top: 2.35rem;
-	}
-	.holiday-notice__star--r {
-		right: 4.6rem;
-		bottom: 2.05rem;
-		width: 0.7rem;
-		height: 0.7rem;
-		opacity: 0.7;
 	}
 	@media (max-width: 820px) {
-		.holiday-notice__holly {
-			display: none;
+		.holiday-notice__lintel {
+			height: 1.9rem;
 		}
-		.holiday-notice__star--l,
-		.holiday-notice__star--r {
-			display: none;
+		.holiday-notice__bells {
+			height: 1.5rem;
+			max-height: 1.5rem;
 		}
 		.holiday-notice__tree {
-			height: 2.9rem;
+			height: 2.85rem;
 		}
 	}
 	@media (max-width: 720px) {
+		.holiday-notice {
+			padding: 0.2rem 0.55rem 0.4rem;
+		}
 		.holiday-notice__row {
-			padding: 0.1rem 0.7rem 0.2rem;
 			gap: 0.3rem;
 		}
 		.holiday-notice__text {
 			font-size: 0.84rem;
-			text-align: left;
+		}
+		.holiday-notice__bells {
+			height: 1.25rem;
+			max-height: 1.25rem;
 		}
 		.holiday-notice__tree {
-			height: 2.55rem;
-		}
-		.holiday-notice__garland {
-			height: 1.7rem;
-		}
-		.holiday-notice__garland--bottom {
-			height: 1.45rem;
-		}
-	}
-	@media (max-width: 520px) {
-		.holiday-notice__tree--flip {
-			display: none;
+			height: 2.4rem;
 		}
 	}
 </style>
