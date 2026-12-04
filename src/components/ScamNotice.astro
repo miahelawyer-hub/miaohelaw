@@ -10,16 +10,21 @@ const copy = scamCopy[lang];
 const closeLabel = lang === 'en' ? 'Close notice' : '关闭声明';
 ---
 
-<div class="scam-modal" data-scam-notice hidden role="dialog" aria-modal="true" aria-labelledby="scam-notice-title">
-	<div class="scam-modal__backdrop" data-scam-notice-dismiss></div>
-	<div class="scam-modal__card">
-		<button class="scam-notice__close" type="button" data-scam-notice-close aria-label={closeLabel}>
-			×
-		</button>
-		<div class="scam-notice__body">
+<div class="scam-modal" data-scam-notice hidden>
+	<div
+		class="scam-modal__card"
+		role="dialog"
+		aria-modal="true"
+		aria-labelledby="scam-notice-title"
+		data-scam-notice-card
+	>
+		<div class="scam-notice__head">
 			<p class="scam-notice__title" id="scam-notice-title">{copy.title}</p>
-			<p class="scam-notice__text" set:html={copy.body} />
+			<button class="scam-notice__close" type="button" data-scam-notice-close aria-label={closeLabel}>
+				×
+			</button>
 		</div>
+		<p class="scam-notice__text" set:html={copy.body} />
 	</div>
 </div>
 <script is:inline>
@@ -38,8 +43,9 @@ const closeLabel = lang === 'en' ? 'Close notice' : '关闭声明';
 		}
 		var close = box.querySelector('[data-scam-notice-close]');
 		if (close) close.addEventListener('click', dismiss);
-		var backdrop = box.querySelector('[data-scam-notice-dismiss]');
-		if (backdrop) backdrop.addEventListener('click', dismiss);
+		box.addEventListener('click', function (event) {
+			if (event.target === box) dismiss();
+		});
 	})();
 </script>
 
@@ -51,42 +57,56 @@ const closeLabel = lang === 'en' ? 'Close notice' : '关闭声明';
 <style is:inline>
 	[data-scam-notice] {
 		position: fixed;
-		inset: 0;
-		z-index: 2000;
-		display: grid;
-		place-items: center;
-		padding: 1rem;
+		top: 0;
+		right: 0;
+		bottom: 0;
+		left: 0;
+		z-index: 4000;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: 1.25rem;
+		box-sizing: border-box;
+		background: rgba(20, 10, 6, 0.55);
 	}
 	[data-scam-notice][hidden] {
 		display: none !important;
 	}
-	[data-scam-notice] .scam-modal__backdrop {
-		position: absolute;
-		inset: 0;
-		background: rgba(20, 10, 6, 0.55);
-	}
 	[data-scam-notice] .scam-modal__card {
-		position: relative;
-		z-index: 1;
-		width: min(36rem, calc(100vw - 1.5rem));
-		max-height: min(70vh, 24rem);
-		overflow: visible;
+		box-sizing: border-box;
+		width: 100%;
+		max-width: 34rem;
+		margin: 0;
 		background: #2b1812;
 		color: #fff8ee;
-		padding: 1.25rem 1.2rem 1.25rem 1.25rem;
+		padding: 1.2rem 1.15rem 1.25rem;
 		border: 1px solid #c8a86a;
 		border-radius: 0.45rem;
 		box-shadow: 0 16px 48px rgba(20, 10, 6, 0.5);
 	}
+	[data-scam-notice] .scam-notice__head {
+		display: flex;
+		align-items: flex-start;
+		justify-content: space-between;
+		gap: 0.75rem;
+		margin: 0 0 0.55rem;
+	}
+	[data-scam-notice] .scam-notice__title {
+		flex: 1 1 auto;
+		margin: 0;
+		padding-top: 0.35rem;
+		font-size: 1.08rem;
+		font-weight: 700;
+		letter-spacing: 0.03em;
+		line-height: 1.4;
+		text-align: left;
+	}
 	[data-scam-notice] .scam-notice__close {
-		position: absolute;
-		top: 0.45rem;
-		right: 0.45rem;
-		z-index: 2;
+		flex: 0 0 2.75rem;
 		display: grid;
 		place-items: center;
-		width: 2.15rem;
-		height: 2.15rem;
+		width: 2.75rem;
+		height: 2.75rem;
 		margin: 0;
 		padding: 0;
 		border: 1px solid #c8a86a;
@@ -94,28 +114,16 @@ const closeLabel = lang === 'en' ? 'Close notice' : '关闭声明';
 		appearance: none;
 		background: #3a2118;
 		color: #f0dc9a;
-		font-size: 1.35rem;
+		font-size: 1.55rem;
 		line-height: 1;
 		cursor: pointer;
+		pointer-events: auto;
 	}
 	[data-scam-notice] .scam-notice__close:hover,
 	[data-scam-notice] .scam-notice__close:focus-visible {
 		color: #fff8e8;
 		background: #4a2c20;
 		border-color: #f0dc9a;
-	}
-	[data-scam-notice] .scam-notice__body {
-		padding-right: 2.1rem;
-		max-height: min(58vh, 20rem);
-		overflow: auto;
-	}
-	[data-scam-notice] .scam-notice__title {
-		margin: 0 0 0.45rem;
-		font-size: 1.08rem;
-		font-weight: 700;
-		letter-spacing: 0.03em;
-		line-height: 1.4;
-		text-align: left;
 	}
 	[data-scam-notice] .scam-notice__text {
 		margin: 0;
@@ -142,9 +150,11 @@ const closeLabel = lang === 'en' ? 'Close notice' : '关闭声明';
 		color: #ffe9b0;
 	}
 	@media (max-width: 720px) {
+		[data-scam-notice] {
+			padding: 1rem;
+		}
 		[data-scam-notice] .scam-modal__card {
-			padding: 1.05rem 1rem 1.05rem 1.05rem;
-			max-height: min(76vh, 22rem);
+			padding: 1.05rem 0.95rem 1.1rem;
 		}
 		[data-scam-notice] .scam-notice__title {
 			font-size: 1rem;
