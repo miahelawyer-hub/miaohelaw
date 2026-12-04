@@ -6,10 +6,11 @@ export const HOLIDAY_REOPEN = '2027-01-04T09:00';
 export const holidayCopy = {
 	zh: {
 		advance:
-			'事务所将于 <strong>2026年12月19日起</strong> 休假，<strong>2027年1月4日上午9点</strong>恢复工作。邮件和网站表格仍可提交，开年后回来再处理和回复。现在仍可联系。',
+			'感谢各位客人一直以来的大力支持。事务所圣诞假期为 <strong>2026年12月19日至 2027年1月3日</strong>，<strong>1月4日上午9点</strong>恢复工作，希望大家理解。祝大家圣诞节快乐，欢迎明年再联系我们。邮件和网站表格假期里仍可提交，回来后处理和回复。',
 		closed:
-			'事务所正在休假，<strong>2027年1月4日上午9点</strong>恢复工作。邮件和网站表格仍可提交，回来后处理和回复。',
-		contactClosed: '休假至 2027年1月4日上午9点。表格和邮件仍可提交，当天9点回来后回复。',
+			'感谢各位客人一直以来的大力支持。事务所圣诞假期为 <strong>2026年12月19日至 2027年1月3日</strong>，<strong>1月4日上午9点</strong>恢复工作，希望大家理解。祝大家圣诞节快乐，欢迎明年再联系我们。邮件和网站表格仍可提交，回来后处理和回复。',
+		contactClosed:
+			'圣诞假期为 2026年12月19日至 2027年1月3日，希望大家理解。表格和邮件仍可提交，1月4日上午9点回来后回复。',
 		contactOpen: '通常3个工作日内回复 · 现正接受新案件',
 		formNoteOpen: '发送本表不表示已经建立律师委托关系。通常 3 个工作日内回复。',
 		formNoteClosed:
@@ -17,11 +18,11 @@ export const holidayCopy = {
 	},
 	en: {
 		advance:
-			'The office will be closed from <strong>19 December 2026</strong> and will reopen at <strong>9:00 a.m. on 4 January 2027</strong>. You can still send email and website forms; we will process and reply after we return. You can still contact us now.',
+			'Thank you for your continued support. Our Christmas holiday is <strong>19 December 2026 through 3 January 2027</strong>. We reopen at <strong>9:00 a.m. on 4 January 2027</strong>, and we appreciate your understanding. Merry Christmas — we look forward to hearing from you in the new year. You can still send email and website forms; we will process and reply after we return.',
 		closed:
-			'The office is closed and will reopen at <strong>9:00 a.m. on 4 January 2027</strong>. You can still send email and website forms; we will process and reply after we return.',
+			'Thank you for your continued support. Our Christmas holiday is <strong>19 December 2026 through 3 January 2027</strong>. We reopen at <strong>9:00 a.m. on 4 January 2027</strong>, and we appreciate your understanding. Merry Christmas — we look forward to hearing from you in the new year. You can still send email and website forms; we will process and reply after we return.',
 		contactClosed:
-			'Closed until 9:00 a.m. on 4 January 2027. You can still submit this form and email; we will reply after we return.',
+			'Christmas holiday 19 December 2026 through 3 January 2027. We appreciate your understanding. You can still submit this form and email; we will reply after 9:00 a.m. on 4 January 2027.',
 		contactOpen: 'Usually responds within 3 business days · Currently accepting new files',
 		formNoteOpen:
 			'Sending this form does not create a lawyer-client relationship. We usually reply within 3 business days.',
