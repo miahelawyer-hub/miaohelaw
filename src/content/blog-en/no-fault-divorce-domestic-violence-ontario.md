@@ -167,6 +167,6 @@ Where harm is real, Ontario law can still respond on **parenting, the home, and 
 
 If this article helps you move from myth to plan, the next step is mapping your own risk profile and legal options with licensed counsel.
 
-**Miao (Mia) He · H. LAW FIRM** · Initial consultation 30 min · $220 + HST · **647-930-6688** · Mandarin & English · Markham office · Ontario-wide where appropriate.
+**Miao (Mia) He · H. LAW FIRM** · Initial consultation 30 min · $240 + HST · **647-930-6688** · Mandarin & English · Markham office · Ontario-wide where appropriate.
 
 LSO #83315K.

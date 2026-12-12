@@ -111,6 +111,6 @@ Once you have the Chinese divorce judgment and come back to Canada, the Canadian
 
 ---
 
-Just got divorce papers from a Chinese court and not sure whether to respond or whether your Ontario property is at risk? Sort out jurisdiction, service, and limitation first. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Just got divorce papers from a Chinese court and not sure whether to respond or whether your Ontario property is at risk? Sort out jurisdiction, service, and limitation first. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This is general legal information only. Not legal advice. No lawyer-client relationship.*

@@ -367,7 +367,7 @@ you when the file closes.
 
 Yes.
 
-Miao He charges **$220 plus HST** for a 30-minute initial 
+Miao He charges **$240 plus HST** for a 30-minute initial 
 consultation. The consultation includes a preliminary assessment 
 of your circumstances, an overview of the legal process, and a 
 discussion of potential fee ranges.

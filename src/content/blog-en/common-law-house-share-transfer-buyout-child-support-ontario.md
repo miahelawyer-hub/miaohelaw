@@ -133,6 +133,6 @@ No. Courts can order him to pay, but can't make him show up. People often ask: i
 
 A house transfer is just a house transfer. Leave support out of a formal agreement and that money stays undefined in a judge's eyes — open to being re-characterized at any time. Put it in, and support still follows income: if income rises, it can be revised upward. Get the agreement right — but understand that the word "buyout" never existed to begin with.
 
-Questions about child support or separation agreements? [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Questions about child support or separation agreements? [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

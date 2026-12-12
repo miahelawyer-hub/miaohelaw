@@ -170,6 +170,6 @@ Does Ontario treat the Chinese certificate date as the divorce date? Usually rec
 
 Separated for years before suing — always expired? Not always, but risky. Earliest of the three wins. s. 2(8) extension is the exception.
 
-If China is done and there's still a house or account in Canada that wasn't in the judgment, map out the divorce date, separation date, and limitation first. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+If China is done and there's still a house or account in Canada that wasn't in the judgment, map out the divorce date, separation date, and limitation first. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article provides general legal information only. It is not legal advice and does not create a solicitor-client relationship.*

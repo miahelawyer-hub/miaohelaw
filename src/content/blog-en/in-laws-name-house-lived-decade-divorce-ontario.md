@@ -147,6 +147,6 @@ So the rule is simple: with [parents' money](/en/blog/chinese-divorce-property-g
 
 If it ever goes to court, only evidence counts. Bank statements for the down payment and mortgage, transfer memos, renovation contracts and invoices, who paid property tax and insurance, the texts and WeChat messages where your in-laws made promises — keep everything. Ontario banks keep records for only seven years; make your own folder. Clarke won because twenty years of contribution was laid out in front of the judge. The BC case won because a bank memo said "mortgage."
 
-A house in your in-laws' names doesn't mean you walk away with nothing in a divorce. Title is paper; money and contribution are substance. But this road runs on evidence, not tears or time. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+A house in your in-laws' names doesn't mean you walk away with nothing in a divorce. Title is paper; money and contribution are substance. But this road runs on evidence, not tears or time. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

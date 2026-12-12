@@ -131,6 +131,6 @@ The process goes like this: sign the retainer agreement and pay the deposit firs
 
 The draft goes to you first. You're good with it, then the other side takes it to their own lawyer, who explains it, makes sure they understand, and each side signs with their own lawyer. When that signing step is done, the agreement is truly settled.
 
-Agreed on everything and want it written up? Remember two things: one lawyer each, and the other side completes ILA before signing. Get those two steps right and the agreement stands solid — nothing to overturn later. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Agreed on everything and want it written up? Remember two things: one lawyer each, and the other side completes ILA before signing. Get those two steps right and the agreement stands solid — nothing to overturn later. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This is general legal information only. Not legal advice. No lawyer-client relationship.*

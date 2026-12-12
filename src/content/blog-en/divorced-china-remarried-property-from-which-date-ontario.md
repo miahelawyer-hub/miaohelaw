@@ -130,6 +130,6 @@ A few other situations people ask about online. A home bought together after the
 
 Look backward only as far as the remarriage date, and bring evidence for your list. Look forward only as far as the separation date, and stop worrying about what happened after. Everything outside those two lines — let it go.
 
-Questions about from which date property is divided? [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Questions about from which date property is divided? [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

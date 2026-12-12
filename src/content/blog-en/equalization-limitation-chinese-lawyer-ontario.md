@@ -195,6 +195,6 @@ If it clearly dealt with equalization, usually not your main issue. If it said n
 ### My spouse passed away, how long do I have?
 6 months to bring the equalization claim. And around the same time, you also have to elect between taking under the will/intestacy vs. claiming equalization under s. 6. Those are two separate steps, don't mix them up.
 
-Limitation is the one issue in property division that negotiation can't fix. Once it's gone, even a strong claim may not get heard. If you've been separated for over five years, or divorced with nothing in writing about property, I suggest [booking an initial consultation](/en/contact/) (30 minutes, $220+HST) to get your dates sorted. Call 647-930-6688.
+Limitation is the one issue in property division that negotiation can't fix. Once it's gone, even a strong claim may not get heard. If you've been separated for over five years, or divorced with nothing in writing about property, I suggest [booking an initial consultation](/en/contact/) (30 minutes, $240+HST) to get your dates sorted. Call 647-930-6688.
 
 *This article provides general legal information only. It is not legal advice and does not create a solicitor-client relationship. Limitation calculations are highly fact and date specific, and missing a deadline can have irreversible consequences. Legislation and case law change — please verify current authority before relying on it.*

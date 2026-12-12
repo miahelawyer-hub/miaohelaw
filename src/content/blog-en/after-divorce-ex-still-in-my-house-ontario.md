@@ -117,6 +117,6 @@ Have them pay rent and put a new agreement in writing with rent, term, and move-
 
 Don't delay. The longer they stay and you say nothing, the more the court may think you acquiesced, and the harder it gets.
 
-If the house is in your name and your ex is still in it, figure out which situation you're in first. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+If the house is in your name and your ex is still in it, figure out which situation you're in first. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article provides general legal information only. It is not legal advice and does not create a solicitor-client relationship.*

@@ -15,4 +15,4 @@ I practise from a Markham office at 7050 Woodbine Avenue, serving clients throug
 
 The articles below address the situations I see most frequently in Markham: matrimonial home disputes, high-asset equalizations, parent down payment claims, custody disputes between parents with family in different countries, and what to look for when choosing a family lawyer.
 
-For an initial consultation at the Markham office (30 minutes, $220 + HST), call **647-930-6688**. I am Miao He, dual-licensed in Ontario and China, Law Society of Ontario #83315K.
+For an initial consultation at the Markham office (30 minutes, $240 + HST), call **647-930-6688**. I am Miao He, dual-licensed in Ontario and China, Law Society of Ontario #83315K.

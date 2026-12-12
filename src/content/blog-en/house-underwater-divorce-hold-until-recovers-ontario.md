@@ -128,6 +128,6 @@ And of course, for the agreement to hold up, the formalities matter: [separate l
 
 No. Five years from now the market hasn't recovered, someone changes their mind, someone stops paying the mortgage — what do you point to? It has to be in a separation agreement, with lawyers on both sides and full financial disclosure. A [verbal deal](/en/blog/said-house-money-yours-wont-sign-agreement-ontario/) counts for nothing in court.
 
-Questions about an underwater house and holding it after divorce? [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Questions about an underwater house and holding it after divorce? [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

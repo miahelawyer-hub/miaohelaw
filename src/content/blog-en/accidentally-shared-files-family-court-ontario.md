@@ -110,6 +110,6 @@ See how the judge thinks — two things: first, how it was obtained, any illegal
 
 So: save the files, go the proper route, and if they play games and won't produce, what you hold proves their bad faith and serves as your evidence.
 
-Files they're sitting on that you managed to get are evidence. Save them first, push them to disclose properly, and if they play games, what you hold still works. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Files they're sitting on that you managed to get are evidence. Save them first, push them to disclose properly, and if they play games, what you hold still works. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This is general legal information only. Not legal advice. No lawyer-client relationship.*

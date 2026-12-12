@@ -144,6 +144,6 @@ One line: don't use family litigation to stall the bank. Stalling just means mor
 
 Behind on the mortgage, the right order is: figure out what stage the bank is at. Not sued yet — talk to the bank now and buy time. Sued but no judgment — move fast on a settlement and get the "I'll sell it myself" path locked in. Judgment granted — stop hoping, deal with it and cut your losses.
 
-Mortgage in default — the longer you drag, the more you lose. What matters is which stage the bank is at and grabbing the window while you can still talk. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Mortgage in default — the longer you drag, the more you lose. What matters is which stage the bank is at and grabbing the window while you can still talk. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This is general legal information only. Not legal advice. No lawyer-client relationship.*

@@ -102,6 +102,6 @@ The most reliable way to protect it is to keep the debt from getting that far: t
 
 Once your child reaches university age and the money is withdrawn for genuine education expenses, it's outside the bank's reach.
 
-Questions about whether the bank can touch an RESP set aside for university? [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Questions about whether the bank can touch an RESP set aside for university? [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

@@ -119,6 +119,6 @@ Two: open a separate account. If mom's money moves in and out fairly often, open
 
 If all of mom's assets are in China, her [will](/en/blog/china-property-ontario-divorce/) can only be signed in China — signing one here is useless. But get a few things ready now: a notarized parent-child relationship certificate and a bilingual notarization of your hukou booklet, done at a Chinese notary office. You don't need them now, but you'll definitely need them for the inheritance process later — and by then they may be hard or impossible to get. Also check that the pinyin of your name on your Canadian ID exactly matches your Chinese passport; if not, get a [same-person affidavit](/en/hague-apostille/same-name-declaration/).
 
-Mom's money stays yours in a divorce not because you say "it's a gift," but because your transfer records are clean. The fewer the moves, the stronger the proof. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Mom's money stays yours in a divorce not because you say "it's a gift," but because your transfer records are clean. The fewer the moves, the stronger the proof. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

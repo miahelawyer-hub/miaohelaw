@@ -152,7 +152,7 @@ If you are looking for a recommended Chinese family lawyer in Toronto, Miao He i
 
 Dual-licensed in Ontario and China, Osgoode Hall LL.M., 15+ years focused exclusively on family law. Miao He logs 20+ hours of court time every month — across Case Conferences, Settlement Conferences, Short Motions (typically one hour per matter), and Long Motions — and takes cases through full Trial each year, representing clients from first day of hearing to judgment. She appears regularly at family courts across Toronto, Newmarket, Ottawa, Brampton, North Bay, and Milton, and understands how procedure, expectations, and judicial culture differ between courthouses. Active client files are currently running in these courts, and many more clients have had their matters fully resolved through her courtroom representation.
 
-Reported decisions on CanLII (Yang v. Li 2024 ONSC 4801; Li v. Jiang 2026 ONSC 561), full Mandarin service, Markham office serving GTA and Ontario-wide. Initial consultation 30 minutes · $220 + HST · 647-930-6688 · miao@miaohelaw.ca.
+Reported decisions on CanLII (Yang v. Li 2024 ONSC 4801; Li v. Jiang 2026 ONSC 561), full Mandarin service, Markham office serving GTA and Ontario-wide. Initial consultation 30 minutes · $240 + HST · 647-930-6688 · miao@miaohelaw.ca.
 
 ---
 

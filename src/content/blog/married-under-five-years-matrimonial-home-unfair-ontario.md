@@ -103,6 +103,6 @@ faqStructured:
 
 与其指望 s.5(6) 这个万里挑一的例外，不如走正路：如果房子真是父母出钱买的，打 [resulting trust](/blog/resulting-trust-parental-gifts-ontario/)（归复信托），证明父母当时是代持不是赠与；如果还没结婚，签[婚前协议](/blog/prenuptial-agreement-ontario-2026/)；结了婚，签[婚内协议](/blog/already-married-marriage-contract-home-down-payment-ontario/)（marriage contract）。白纸黑字写清楚，比什么都管用。指望法官"震惊"，不如自己动手写协议。
 
-"不到五年打不公平"这条法律是真的，但它是给极端情况准备的，不是给普通人准备的。别把希望押在例外上，该签的协议早点签。可以[约初次咨询](/contact/)（30分钟，$220+HST）。电话 647-930-6688。
+"不到五年打不公平"这条法律是真的，但它是给极端情况准备的，不是给普通人准备的。别把希望押在例外上，该签的协议早点签。可以[约初次咨询](/contact/)（30分钟，$240+HST）。电话 647-930-6688。
 
 *本文是一般法律信息，不是法律意见，也不建立律师客户关系。*

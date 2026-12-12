@@ -125,6 +125,6 @@ If they start sending money, take it, record it, don't say verbally "the past is
 
 ---
 
-If you've been separated and never claimed child support, check whether you have effective notice and from what date it runs. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+If you've been separated and never claimed child support, check whether you have effective notice and from what date it runs. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article provides general legal information only. It is not legal advice and does not create a solicitor-client relationship.*

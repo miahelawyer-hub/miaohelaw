@@ -185,6 +185,6 @@ Split the finances. File taxes as separated. Stop appearing at social events as 
 
 And conversely: if nothing grew after separation — assets only shrank — then fighting over the date isn't worth much. Pick your battles. Don't spend four days in trial over a point of pride.
 
-The separation date decides the valuation date, the support clock, and where child support starts. Living apart under the same roof is possible — but every step has to look like separation. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+The separation date decides the valuation date, the support clock, and where child support starts. Living apart under the same roof is possible — but every step has to look like separation. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This is general legal information only. Not legal advice. No lawyer-client relationship.*

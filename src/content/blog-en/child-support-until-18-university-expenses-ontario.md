@@ -105,6 +105,6 @@ Before suing, weigh the costs carefully. Ontario lawyers [bill by the hour](/en/
 
 This is also why agreements should be [drafted by a lawyer](/en/blog/same-lawyer-both-sides-separation-agreement-ontario/) rather than signed without advice. No one signing a separation agreement is thinking about a tuition dispute ten years down the road — that is precisely the blind spot. Lawyers encounter cases like this every day. We know where agreements fall short and what should have been included, so an experienced lawyer drafts with those risks already addressed.
 
-Questions about university expenses after an agreement that only ran to 18? [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Questions about university expenses after an agreement that only ran to 18? [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

@@ -139,6 +139,6 @@ Many people think signing an agreement means "burning bridges." It doesn't. Quit
 
 But if you drag your feet and wait until the relationship is fully broken to negotiate, you'll be negotiating a different deal. I've seen too many people who wouldn't talk when they could, only to regret it when they couldn't.
 
-"He said the house and money are mine" sounds lovely. But lovely words, unwritten, are words never spoken in court. An oral promise is no promise. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+"He said the house and money are mine" sounds lovely. But lovely words, unwritten, are words never spoken in court. An oral promise is no promise. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

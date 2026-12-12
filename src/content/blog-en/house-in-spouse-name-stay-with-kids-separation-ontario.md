@@ -112,6 +112,6 @@ Whether it's an agreed sale or a court order to sell, if one side refuses to lea
 
 ---
 
-House in your spouse's name, kids in school, don't want to move — don't move out on your own, and don't get scared off by one sentence. If there's hitting or threats, call the police first and stay safe. Sort out how to live there now and how to divide it in the end, then take the next step. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+House in your spouse's name, kids in school, don't want to move — don't move out on your own, and don't get scared off by one sentence. If there's hitting or threats, call the police first and stay safe. Sort out how to live there now and how to divide it in the end, then take the next step. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This is general legal information only. Not legal advice. No lawyer-client relationship.*

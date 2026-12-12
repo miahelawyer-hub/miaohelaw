@@ -158,6 +158,6 @@ Is "no child support" enforceable? No. If the court finds it unreasonable, it wi
 
 Can a forced agreement be set aside? Possibly. Depends on the evidence.
 
-If you want to put property and support in writing before separation, or you already have a marriage contract and aren't sure if the child and property terms work, [book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+If you want to put property and support in writing before separation, or you already have a marriage contract and aren't sure if the child and property terms work, [book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article provides general legal information only. It is not legal advice and does not create a solicitor-client relationship.*

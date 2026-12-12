@@ -92,6 +92,6 @@ If you don't, the other side can have you noted in default. Once that happens, t
 
 So if you get served and think it's all nonsense, still file your Answer. If your Answer is clear, the other side's requests won't get through.
 
-[Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+[Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article provides general legal information only. It is not legal advice and does not create a solicitor-client relationship.*

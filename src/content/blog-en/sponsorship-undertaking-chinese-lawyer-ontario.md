@@ -174,6 +174,6 @@ Yes. The undertaking is with the federal government (Quebec administers its own 
 
 ---
 
-Sponsorship obligations and family-law support duties are routinely confused, and they are handled very differently. If your marriage is breaking down during a sponsorship period, [book a 30-minute initial consultation](/en/contact/) ($220 + HST). Call 647-930-6688.
+Sponsorship obligations and family-law support duties are routinely confused, and they are handled very differently. If your marriage is breaking down during a sponsorship period, [book a 30-minute initial consultation](/en/contact/) ($240 + HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a solicitor-client relationship. Sponsorship undertakings arise under federal immigration law; obtain advice from a licensed immigration professional on status and sponsorship. Family-law arrangements are fact-specific.*

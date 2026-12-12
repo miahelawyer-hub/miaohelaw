@@ -118,6 +118,6 @@ $250,000 sitting in an account and $250,000 from selling a house come to the sam
 
 A verbal separation locks in nothing; the separation-day numbers are what they are, and turning money into a house doesn't make it disappear. If you want fewer headaches, sign the separation agreement before you buy.
 
-Questions about separation and property division? [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Questions about separation and property division? [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

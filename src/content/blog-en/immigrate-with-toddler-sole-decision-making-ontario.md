@@ -104,6 +104,6 @@ Write down every verbal promise immediately — but get it into a formal agreeme
 
 If immigration is the goal, get legal advice on the [relocation](/en/blog/relocate-child-china-mandarin-lawyer-ontario/) process before making plans, not [after the move](/en/blog/child-taken-to-china-ontario/).
 
-Questions about immigrating with a child, or sole decision-making? [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Questions about immigrating with a child, or sole decision-making? [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

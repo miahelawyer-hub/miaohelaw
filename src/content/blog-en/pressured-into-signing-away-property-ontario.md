@@ -126,6 +126,6 @@ You can, but its validity will be uncertain and left for a court to decide later
 
 If you're ever told "come sign tomorrow," remember three things: don't rush to sign — get your own lawyer first; before signing, insist on seeing the other side's financial disclosure; and keep every record of how you were notified — WeChat messages, call logs. Those three are what you'll stand on later.
 
-Questions about a family property agreement? [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Questions about a family property agreement? [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

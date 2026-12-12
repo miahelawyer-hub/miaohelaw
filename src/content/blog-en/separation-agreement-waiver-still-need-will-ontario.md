@@ -113,6 +113,6 @@ Review any old will: if it was made during the marriage and names your ex, revok
 
 A will is not once-and-for-all: update it when your assets or your children's circumstances change.
 
-Questions about a separation agreement that waives inheritance, and whether you still need a will? [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Questions about a separation agreement that waives inheritance, and whether you still need a will? [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

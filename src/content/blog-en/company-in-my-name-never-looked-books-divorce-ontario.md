@@ -131,6 +131,6 @@ Second, find out whether you're a director. If you are, the company's tax positi
 
 Third, get a lawyer — and be ready to retain a valuator. Valuing a company is technical work. Forensic accountants see more than you'd expect: related-party transactions, personal expenses run through the company, retained earnings — every line can affect valuation and support.
 
-Whose name the company is in decides where the counting starts in a divorce. But that's only the start — valuation, income imputation, and director's liability follow, and every step is money. Understand the books before the divorce, not after. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Whose name the company is in decides where the counting starts in a divorce. But that's only the start — valuation, income imputation, and director's liability follow, and every step is money. Understand the books before the divorce, not after. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

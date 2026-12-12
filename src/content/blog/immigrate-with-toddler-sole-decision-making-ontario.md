@@ -104,6 +104,6 @@ faqStructured:
 
 真想移民，先找律师评估[搬迁](/blog/relocate-child-china-mandarin-lawyer-ontario/)的法律程序，不要[先搬走了再补手续](/blog/child-taken-to-china-ontario/)。
 
-想带孩子移民、单独抚养权的问题，可以[约初次咨询](/contact/)（30分钟，$220+HST）。电话 647-930-6688。
+想带孩子移民、单独抚养权的问题，可以[约初次咨询](/contact/)（30分钟，$240+HST）。电话 647-930-6688。
 
 *本文是一般法律信息，不是法律意见，也不建立律师客户关系。*

@@ -132,6 +132,6 @@ No marriage, no [property equalization](/en/blog/common-law-three-years-ontario-
 
 Fighting in court over that extra slice: both sides' legal fees added together exceed what you're fighting for, plus a year or two of your time and energy. For what? Better to sit down and sign a proper separation agreement — done in one go. Saving small money to spend big money is the worst trade there is.
 
-The house sold and the money split doesn't mean it's over. "Over" is a separation agreement the court recognizes. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+The house sold and the money split doesn't mean it's over. "Over" is a separation agreement the court recognizes. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

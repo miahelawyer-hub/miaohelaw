@@ -106,6 +106,6 @@ Both of you in China for over a year — Ontario won't hear it. You can only fil
 
 ---
 
-Property on both sides? Check where you've each lived for a year first, then pick where to file. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Property on both sides? Check where you've each lived for a year first, then pick where to file. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This is general legal information only. Not legal advice. No lawyer-client relationship.*

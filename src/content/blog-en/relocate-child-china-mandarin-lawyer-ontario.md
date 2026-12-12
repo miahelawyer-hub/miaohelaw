@@ -186,6 +186,6 @@ It may be treated as wrongful removal. The other parent can bring an urgent moti
 
 ---
 
-In relocation cases involving mainland China, the outcome rarely turns on why you want to move. It turns on whether an Ontario order will still mean anything once the child has left. If you are considering a move to China — or the other parent has proposed one — [book a 30-minute initial consultation](/en/contact/) ($220 + HST). Call 647-930-6688.
+In relocation cases involving mainland China, the outcome rarely turns on why you want to move. It turns on whether an Ontario order will still mean anything once the child has left. If you are considering a move to China — or the other parent has proposed one — [book a 30-minute initial consultation](/en/contact/) ($240 + HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a solicitor-client relationship. Relocation outcomes are highly fact-specific; obtain advice on your own circumstances from a licensed lawyer.*

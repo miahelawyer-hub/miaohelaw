@@ -140,6 +140,6 @@ Even with both names on title, up or down later, the court won't adjust it. The 
 
 ---
 
-If the house went up after separation, sort out the separation date and title first. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+If the house went up after separation, sort out the separation date and title first. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article provides general legal information only. It is not legal advice and does not create a solicitor-client relationship.*

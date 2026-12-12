@@ -115,6 +115,6 @@ You staying there, or a brother or sister staying there — the court sometimes 
 
 ---
 
-If your child doesn't want to see the other parent alone, sort out age, evidence, and safety risk first. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+If your child doesn't want to see the other parent alone, sort out age, evidence, and safety risk first. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This is general legal information only. Not legal advice. No lawyer-client relationship.*

@@ -133,6 +133,6 @@ What courts look at: timing (clustered before separation?), amounts (out of the 
 
 Demand records for every claimed debt: IOU, transfer slip, bank statement. All of them. Keep your own transfer records, and save any [messages](/en/blog/electronic-evidence-ontario-family-court/) where your spouse acknowledged a debt. Pin down the separation date, and separate joint accounts and shared expenses promptly after it. If you notice large transfers or sudden borrowing in the year before separation, map out the timeline and amounts — that evidence is key to an unequal-division claim.
 
-Questions about a pile of debts that surfaced at divorce? [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Questions about a pile of debts that surfaced at divorce? [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

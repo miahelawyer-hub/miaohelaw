@@ -150,6 +150,6 @@ If the court thinks the waiver is unreasonable, or if someone genuinely needs su
 
 So spousal support clauses need to be drafted clearly. A one-liner won't cut it. Talk to a lawyer who practices family law.
 
-To [book an initial consultation](/en/contact/) (30 minutes, $220+HST), call 647-930-6688.
+To [book an initial consultation](/en/contact/) (30 minutes, $240+HST), call 647-930-6688.
 
 *This article provides general legal information only. It is not legal advice and does not create a solicitor-client relationship.*

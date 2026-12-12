@@ -143,6 +143,6 @@ Don't delay the previous generation's estate. Do it while the elders are alive. 
 
 ---
 
-If an elder's name has ever appeared in different versions, do the declaration early. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+If an elder's name has ever appeared in different versions, do the declaration early. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article provides general legal information only. It is not legal advice and does not create a solicitor-client relationship.*

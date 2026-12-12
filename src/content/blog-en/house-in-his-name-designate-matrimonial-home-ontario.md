@@ -115,6 +115,6 @@ Relationship breaking down, separation negotiations underway, signs of [asset-sh
 
 One line: not being on title doesn't mean you're powerless. Designation is the lock the law left for you.
 
-Worried the other side will move on the house? The earlier you designate, the safer. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Worried the other side will move on the house? The earlier you designate, the safer. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

@@ -147,6 +147,6 @@ Why? Advice fades over time. And things change — incomes, assets, the whole pi
 
 Getting a lawyer's advice is the most effective way to protect your own interests. Don't wait until after the wedding — by then it's late.
 
-Years together, whose property is whose, whether support is owed, whether to sign an agreement — get each step right and you save yourself trouble down the road. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Years together, whose property is whose, whether support is owed, whether to sign an agreement — get each step right and you save yourself trouble down the road. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This is general legal information only. Not legal advice. No lawyer-client relationship.*

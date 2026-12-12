@@ -15,4 +15,4 @@ I am Miao He, a family lawyer dual-licensed in Ontario and China (LSO #83315K). 
 
 The articles below cover the questions my Chinese-Canadian clients actually ask: how parent down payments are treated at separation, whether a marriage registered in China affects an Ontario divorce, what happens to assets held back in China, how WeChat evidence performs in Ontario courtrooms, and much more.
 
-If any of these situations resonate, call **647-930-6688** for a 30-minute initial consultation ($220 + HST). Office in Markham. Serving the Greater Toronto Area in Mandarin and English.
+If any of these situations resonate, call **647-930-6688** for a 30-minute initial consultation ($240 + HST). Office in Markham. Serving the Greater Toronto Area in Mandarin and English.

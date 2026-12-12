@@ -103,6 +103,6 @@ There's one more scenario where judges weigh the human element: children. Withou
 
 Rather than betting on the one-in-ten-thousand exception of s.5(6), take the proper road: if the house was really your parents' money, argue [resulting trust](/en/blog/resulting-trust-parental-gifts-ontario/) — prove your parents were holding it in trust, not gifting it. Not married yet? Sign a [prenup](/en/blog/prenuptial-agreement-ontario-2026/). Already married? Sign a [marriage contract](/en/blog/already-married-marriage-contract-home-down-payment-ontario/). Get it in black and white — that beats everything. Don't wait for a judge to be "shocked"; write the agreement yourself.
 
-The "under five years" rule is real — but it's built for extreme cases, not ordinary ones. Don't pin your hopes on the exception; sign the agreements you should have signed. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+The "under five years" rule is real — but it's built for extreme cases, not ordinary ones. Don't pin your hopes on the exception; sign the agreements you should have signed. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

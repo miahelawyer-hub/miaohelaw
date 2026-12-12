@@ -108,6 +108,6 @@ One more line: a Canadian will covers Canadian property. If you also own propert
 
 When someone dies, the taxman doesn't wait for the sale. The market value on the date of death is the number the tax is calculated on. The house can be sold slowly; the tax can't.
 
-Questions about wills and estate planning? [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+Questions about wills and estate planning? [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article is general legal information, not legal advice, and does not create a lawyer-client relationship.*

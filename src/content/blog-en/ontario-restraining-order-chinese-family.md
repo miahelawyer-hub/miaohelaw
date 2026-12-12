@@ -319,4 +319,4 @@ Emergency orders are typically around **14 days**, followed by a full hearing. P
 
 **Office:** Markham (serving the Greater Toronto Area). **Mandarin and English.** For consultation: **647-930-6688** or **miao@miaohelaw.ca**.
 
-**Initial consultation:** 30 minutes, **CAD $220 + HST**. Priority scheduling may be available for urgent domestic-violence matters.
+**Initial consultation:** 30 minutes, **CAD $240 + HST**. Priority scheduling may be available for urgent domestic-violence matters.

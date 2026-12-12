@@ -369,7 +369,7 @@ export const faqItemsEn: FaqItemEn[] =
   {
     "slug": "divorce-lawyer-cost-ontario",
     "question": "How much does a divorce lawyer cost in Ontario?",
-    "summary": "An uncontested divorce with a fixed fee arrangement typically costs $2,000 to $5,000. Contested litigation is billed hourly — complex cases can cost $50,000 to $80,000+ per year in legal fees. Miao He initial 30-minute consultation is $220 + HST.",
+    "summary": "An uncontested divorce with a fixed fee arrangement typically costs $2,000 to $5,000. Contested litigation is billed hourly — complex cases can cost $50,000 to $80,000+ per year in legal fees. Miao He initial 30-minute consultation is $240 + HST.",
     "answers": [
       "Costs vary significantly. An uncontested divorce fixed-fee arrangement is typically $2,000 to $5,000.",
       "Contested litigation is billed at hourly rates. In complex cases involving property valuation disputes, custody battles, or cross-border assets, annual legal fees can reach $50,000 to $80,000 or more."
@@ -379,10 +379,10 @@ export const faqItemsEn: FaqItemEn[] =
       "Contested matters are billed at hourly rates that vary by lawyer experience and location. For contested litigation involving multiple issues (property, support, and custody), a client can expect to spend $15,000 to $30,000 at minimum, and significantly more in complex cases. Cases involving business valuations, cross-border assets, or lengthy trials can cost $80,000 to $200,000 or more over the life of the file.",
       "Courts also have the power to award costs against a party who has conducted the litigation unreasonably — which provides an incentive to behave reasonably and make realistic settlement offers.",
       "The most cost-effective approach in almost every case is to invest upfront in negotiating a comprehensive separation agreement. The cost of a well-drafted agreement is typically a fraction of the cost of contested litigation.",
-      "Miao He initial consultation is 30 minutes at $220 + HST, conducted in Mandarin or English. To book, call 647-930-6688."
+      "Miao He initial consultation is 30 minutes at $240 + HST, conducted in Mandarin or English. To book, call 647-930-6688."
     ],
     "metaTitle": "How Much Does a Divorce Lawyer Cost in Ontario? | Miao He",
-    "metaDescription": "Uncontested divorce typically costs $2,000–$5,000. Contested litigation can cost $50,000–$80,000+ per year. Initial 30-minute consultation with Miao He is $220 + HST. 647-930-6688.",
+    "metaDescription": "Uncontested divorce typically costs $2,000–$5,000. Contested litigation can cost $50,000–$80,000+ per year. Initial 30-minute consultation with Miao He is $240 + HST. 647-930-6688.",
     "keywords": "divorce lawyer cost Ontario,family lawyer fees Ontario,uncontested divorce cost,contested divorce cost Ontario,Miao He consultation"
   },
   {
@@ -582,20 +582,20 @@ export const faqItemsEn: FaqItemEn[] =
   {
     "slug": "book-consultation-miao-he",
     "question": "How do I book a consultation with Miao He?",
-    "summary": "Call 647-930-6688 or email miao@miaohelaw.ca. Consultations are 30 minutes at $220 + HST, conducted in Mandarin or English, in person at the Markham office or by video. There is no obligation to retain after the consultation.",
+    "summary": "Call 647-930-6688 or email miao@miaohelaw.ca. Consultations are 30 minutes at $240 + HST, conducted in Mandarin or English, in person at the Markham office or by video. There is no obligation to retain after the consultation.",
     "answers": [
-      "Call 647-930-6688 or email miao@miaohelaw.ca to book a 30-minute initial consultation at $220 + HST.",
+      "Call 647-930-6688 or email miao@miaohelaw.ca to book a 30-minute initial consultation at $240 + HST.",
       "Consultations are available in Mandarin and English, in person at the Markham office (208-7050 Woodbine Ave) or by video."
     ],
     "details": [
-      "Miao He offers initial consultations of 30 minutes at a fixed fee of $220 + HST. The consultation can be conducted in Mandarin or English, depending on your preference.",
+      "Miao He offers initial consultations of 30 minutes at a fixed fee of $240 + HST. The consultation can be conducted in Mandarin or English, depending on your preference.",
       "The consultation can take place in person at the H. LAW FIRM office at 208-7050 Woodbine Avenue, Markham, Ontario, or by video conference for clients who prefer to meet remotely.",
       "The initial consultation is designed to give you a clear understanding of your legal situation: what rights you have, what the process looks like, and what options are available to you. You are under no obligation to retain Miao He after the consultation.",
       "Miao He serves clients throughout the Greater Toronto Area and all of Ontario. She holds both an Ontario bar licence (LSO #83315K) and a Chinese bar licence, making her uniquely equipped to handle family law matters involving Canadian and Chinese elements.",
       "To book, call 647-930-6688 or email miao@miaohelaw.ca. You can also submit an inquiry through the contact form at miaohelaw.ca/en/contact."
     ],
     "metaTitle": "How to Book a Consultation With Miao He | Ontario Family Lawyer",
-    "metaDescription": "Call 647-930-6688 or email miao@miaohelaw.ca. Consultations are 30 minutes at $220 + HST, in Mandarin or English, in person at the Markham office or by video. No obligation to retain after the consultation.",
+    "metaDescription": "Call 647-930-6688 or email miao@miaohelaw.ca. Consultations are 30 minutes at $240 + HST, in Mandarin or English, in person at the Markham office or by video. No obligation to retain after the consultation.",
     "keywords": "book consultation Miao He,family lawyer Markham,Chinese family lawyer GTA,Ontario family law consultation,647-930-6688",
     "pairedFaqPath": "/faq/book-consultation-miao-he/"
   },

@@ -117,6 +117,6 @@ If you didn't owe child support, the court can treat it as spousal support. Even
 
 One warning: large cash amounts over a long time with no proof — if you can't prove it, the court won't count it.
 
-If there's a foreign divorce in the picture and you're worried about support being blocked, figure out recognition first, then talk numbers. [Book an initial consultation](/en/contact/) (30 minutes, $220+HST). Call 647-930-6688.
+If there's a foreign divorce in the picture and you're worried about support being blocked, figure out recognition first, then talk numbers. [Book an initial consultation](/en/contact/) (30 minutes, $240+HST). Call 647-930-6688.
 
 *This article provides general legal information only. It is not legal advice and does not create a solicitor-client relationship.*
